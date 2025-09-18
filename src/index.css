@@ -38,6 +38,6 @@
   }
   
   .textarea-default {
-    @apply w-full px-4 py-3 bg-dark-surface border border-gray-700 rounded-md text-dark-text placeholder-gray-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200 resize-vertical min-h-[120px];
+    @apply w-full px-4 py-3 bg-dark-surface border border-gray-700 rounded-md text-dark-text placeholder-gray-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200 resize-y min-h-[120px];
   }
 }
